@@ -1,0 +1,38 @@
+{
+  "scanned_count": 4,
+  "scanned_bytes": 4027,
+  "duplicate_waste": 2156,
+  "duplicate_file_count": 3,
+  "errors": 0,
+  "duplicates": [
+    {
+      "digest": "ab8fe0569bd13a89279f1833d409fbf97cbce190285414e883adf807342c46e7",
+      "size": 1078,
+      "count": 3,
+      "recoverable": 2156,
+      "files": [
+        "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\dupegone-demo\\a.txt",
+        "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\dupegone-demo\\b.txt",
+        "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\dupegone-demo\\c.txt"
+      ]
+    }
+  ],
+  "big_files": [
+    {
+      "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\dupegone-demo\\a.txt",
+      "size": 1078
+    },
+    {
+      "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\dupegone-demo\\b.txt",
+      "size": 1078
+    },
+    {
+      "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\dupegone-demo\\c.txt",
+      "size": 1078
+    },
+    {
+      "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\dupegone-demo\\proj.toml",
+      "size": 793
+    }
+  ]
+}
